@@ -1,3 +1,7 @@
+<img width="1240" height="653" alt="Screenshot 2026-12-15 193255" src="https://github.com/user-attachments/assets/6236f374-8746-42da-9eeb-cf1b8cfd53cb" />
+<img width="1245" height="661" alt="Screenshot 2026-12-15 193240" src="https://github.com/user-attachments/assets/29a72235-ef93-4d04-9205-322e5005d55f" />
+<img width="1227" height="772" alt="Screenshot 2026-12-15 193153" src="https://github.com/user-attachments/assets/940ea772-6de2-43a0-951b-d7cc4db201ed" />
+<img width="927" height="668" alt="Screenshot 2026-12-15 193058" src="https://github.com/user-attachments/assets/2330aa47-c3d9-4aae-a89e-3feb24945b62" />
 # Netflix Data Analysis (Exploratory Data Analysis)
 
 ## 📌 Project Overview
